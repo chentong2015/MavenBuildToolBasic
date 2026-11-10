@@ -1,0 +1,31 @@
+TODO. Apache Maven Assembly Plugin 整个项目装配的插件, 包含依赖Jar包
+Combine project output into a single distributable archive that also
+contains dependencies, modules, site documentation, and other files
+
+https://maven.apache.org/plugins/maven-assembly-plugin/assembly.html
+
+<plugin>
+    <groupId>org.apache.maven.plugins</groupId>
+    <artifactId>maven-assembly-plugin</artifactId>
+    <version>3.7.1</version>
+    <configuration>
+        <archive>
+            <manifest>
+                <mainClass>com.xxx.com.MainApplication</mainClass>
+            </manifest>
+        </archive>
+        <descriptorRefs>
+            <descriptorRef>jar-with-dependencies</descriptorRef>
+        </descriptorRefs>
+        <appendAssemblyId>false</appendAssemblyId>
+    </configuration>
+    <executions>
+        <execution>
+            <id>make-assembly</id>
+            <phase>package</phase>
+            <goals>
+                <goal>single</goal>
+            </goals>
+        </execution>
+    </executions>
+</plugin>

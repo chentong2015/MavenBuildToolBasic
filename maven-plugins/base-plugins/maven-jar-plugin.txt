@@ -6,18 +6,11 @@ Add maven-jar-plugin to the build will get the pre-process-classes execution
     <artifactId>maven-jar-plugin</artifactId>
     <version>3.4.2</version>
     <configuration>
-        <!-- 指定要打包的路径和文件 -->
         <includes>
-            <include>**/*.xml</include>
+            <include>**/*.xml</include>  <!-- 指定要打包的路径和文件 -->
         </includes>
-
-        <!-- 定义生成jar包的名称 -->
-        <finalName>parent.target.jar</finalName>
-
+        <finalName>parent.target.jar</finalName> <!-- 定义生成jar包的名称 -->
         <archive>
-            <!-- 已废弃: 设置是否在archive中包含INDEX.LIST文件 -->
-            <index>false</index>
-
             <!-- TODO. 该插件可以配置项目启动执行的mainClass -->
             <manifest>
                 <addClasspath>true</addClasspath>
