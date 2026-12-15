@@ -1,9 +1,10 @@
-TODO. Maven中心仓库
+TODO. Maven 中心仓库: 比MVN Repo包含的版本全
 https://repo.maven.apache.org/maven2/
+
 https://mvnrepository.com/
 https://central.sonatype.com/
 
 TODO. Local 本地仓库: 优先检测本地依赖，反之从远程中心下载
 /m2/repository/<groupId>/artifactId>/<version>
 
-Main主仓库是不允许下载SNAPSHOP，可自定义添加快照依赖的仓库
+Main主仓库默认不允许下载SNAPSHOT版本依赖，可自定义添加快照依赖的仓库
