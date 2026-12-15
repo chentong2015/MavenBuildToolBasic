@@ -5,6 +5,9 @@ https://repo.maven.apache.org/maven2/
 https://mvnrepository.com/
 https://mvnrepository.com/repos/central
 
+https://jcenter.bintray.com/
+https://repo1.maven.org/maven2/
+
 TODO. Local 本地仓库: 优先检测本地依赖，反之从远程中心下载
 /m2/repository/<groupId>/artifactId>/<version>
 
