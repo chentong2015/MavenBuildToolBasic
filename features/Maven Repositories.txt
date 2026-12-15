@@ -1,8 +1,9 @@
-TODO. Maven 中心仓库: 比MVN Repo包含的版本全
-https://repo.maven.apache.org/maven2/
-
-https://mvnrepository.com/
 https://central.sonatype.com/
+
+TODO. Maven 中心仓库
+https://repo.maven.apache.org/maven2/
+https://mvnrepository.com/
+https://mvnrepository.com/repos/central
 
 TODO. Local 本地仓库: 优先检测本地依赖，反之从远程中心下载
 /m2/repository/<groupId>/artifactId>/<version>
